@@ -1,7 +1,11 @@
 # Amplitude Dev Docs Wiki  
 
 * [Home](./Home)
-  * [Getting Started](#install)
+  * [Install](#install)
+  * [Write and Publish](#write-and-publish)
+  * [Resources](#resources)
+  * [Known issues and hacks](#known-issues-and-hacks-i-dont-feel-bad-about)
+
 * [Formatting Cheatsheet](./Formatting-Cheatsheet)
 * [Style Guide](./Style-Guide)
 
