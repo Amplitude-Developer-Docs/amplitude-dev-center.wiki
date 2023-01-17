@@ -64,7 +64,10 @@ For maximum accessibility and to keep from having mess with more columns than ne
 
 |**Rule**|**Don't** :x:|**Do** :white_check_mark:|
 |-------|----------|-------|
-|*Optional, required. Type. Description.* *Defaults*.|Specifies additional configuration options for the Ampli Wrapper. This field is optional. Default is `false`.|Optional. String. Specifies additional configuration options for the Ampli Wrapper. Defaults to `false`.|
+|*Optional, required. Type. Description.* *Defaults*.|Specifies additional configuration options for the Ampli Wrapper. This field is optional. Default is `false`.|<span class="optional">Optional</span>. String. Specifies additional configuration options for the Ampli Wrapper. Defaults to `false`.|
+
+
+Wrap the term _Optional_ in `<span class="optional">`, and wrap _Required_ in `<span class="required">`. This adds the special formatting to the term. 
 
 Example table: 
 
