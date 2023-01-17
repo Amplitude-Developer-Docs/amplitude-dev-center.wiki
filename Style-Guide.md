@@ -1,4 +1,4 @@
-# Amplitude Developer Center Style Guide
+This is the official Amplitude Developer Docs style guide. We offload most of the work onto Vale to keep the explicit style guide short, sweet, and accessible. We've found that engineers don't care about the minutiae of the English language as much as writers do, so we kept the official style guide as high-level as possible so our contributors only have to worry about the most important things. 
 
 > :pushpin: **Expect this guide to change**. The Amplitude Developer Center is maturing and this guide will evolve. 
 
@@ -10,7 +10,9 @@ Anyone contributing to the Amplitude developer docs, primarily engineers, produc
 ## About Vale
 ----------
 
-Vale is a syntax-aware linter. We use it in the Developer Doc Center project. If you are contributing to dev doc, I **highly recommend** taking the time to install Vale locally. It is configured for our style guide, and flags style issues in your work. Learn more in the [README](https://github.com/Amplitude-Developer-Docs/amplitude-dev-center).
+Vale is a syntax-aware linter. We use it in the Developer Doc Center project to do the heavy lifting so we don't have to have a long, intimidating style guide.
+
+If you are contributing to dev doc often, we **highly recommend** taking the time to install Vale locally. It is configured for our style guide, and flags style issues in your work. Learn more in the [README](https://github.com/Amplitude-Developer-Docs/amplitude-dev-center).
 
 ## The reason we have a style guide
 -------------
@@ -57,6 +59,8 @@ For example, when introducing a function in the docs:
 
 ## Parameter tables
 ---------------
+
+For maximum accessibility and to keep from having mess with more columns than necessary, we use a simple format for parameter tables.
 
 |**Rule**|**Don't** :x:|**Do** :white_check_mark:|
 |-------|----------|-------|
