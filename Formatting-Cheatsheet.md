@@ -1,3 +1,5 @@
+This cheatsheet covers our most frequently-used formatting features like admonitions and code blocks.
+
 Abbreviations
 -------------
 
