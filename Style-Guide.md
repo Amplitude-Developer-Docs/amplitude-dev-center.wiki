@@ -65,3 +65,10 @@ For maximum accessibility and to keep from having mess with more columns than ne
 |**Rule**|**Don't** :x:|**Do** :white_check_mark:|
 |-------|----------|-------|
 |*Optional, required. Type. Description.* *Defaults*.|Specifies additional configuration options for the Ampli Wrapper. This field is optional. Default is `false`.|Optional. String. Specifies additional configuration options for the Ampli Wrapper. Defaults to `false`.|
+
+Example table: 
+
+| Name|Description|
+|----|-----|
+|`props`|<span class="optional">Optional</span>. Integer. Set to 1 to include user properties in the response object.|
+|`propKeys`|<span class="optional">Optional</span>. string[]. One or more user properties to include in the response. If left undefined and props=1, response object returns all available user properties.|
