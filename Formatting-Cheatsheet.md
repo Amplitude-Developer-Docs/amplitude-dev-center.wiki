@@ -257,17 +257,22 @@ Page Titles (and Nav Titles)
 
 You can set different titles for a page -- its page title and it's nav title. This is useful if your doc might have a similar name to docs for other Amplitude products, such as "JavaScript SDK". You can set a longer, more descriptive page title to help with SEO and site search and a shorter title to keep the nav looking clean.
 
-![image highlighting heading 1 on a page, and highlighting the page's name in left nav](docs/assets/images/metadocs-page-and-nav-titles.png)
+<img src="https://raw.githubusercontent.com/Amplitude-Developer-Docs/amplitude-dev-center/main/docs/assets/images/metadocs-page-and-nav-titles.png"  width="600">
 
 1. Page title
 2.  Nav title
 
 Set the page title in the `title` metadata on each page. You can set the title that appears in the left nav separately in mkdocs.yml by entering the name before the file path like `- Page Title: path/to/page.md`
 
-![image that shows a page title set in mkdocs.yml](docs/assets/images/metadocs-page-title-yaml.png)
+```
+ - Cloud Storage:
+        - data/destinations/cloud-storage-overview.md
+        - Amazon S3: data/destinations/amazon-s3.md
+        - Google Cloud Storage: data/destinations/google-cloud-storage.md
 
-In this example, the manually-set nav titles are S3 Import, S3 Export, BigQuery Import, BigQuery Export.
+```
 
+In this example, the manually-set nav titles are Amazon S3 and Google Cloud Storage.
 
 Required/Optional Formatting 
 ----------------------------
