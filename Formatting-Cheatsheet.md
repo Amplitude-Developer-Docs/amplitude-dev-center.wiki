@@ -268,6 +268,27 @@ Set the page title in the `title` metadata on each page. You can set the title t
 
 In this example, the manually-set nav titles are S3 Import, S3 Export, BigQuery Import, BigQuery Export.
 
+
+Required/Optional Formatting 
+----------------------------
+We use CSS classes to highlight _Required_ and _Optional_ in a different color to make them stand out more visually.
+
+In parameter tables, wrap the term _Optional_ in `<span class="optional">`, and wrap _Required_ in `<span class="required">`. 
+
+See the formatting in action on [this page](https://www.docs.developers.amplitude.com/analytics/apis/chart-annotations-api/#create-annotation-query-parameters).
+
+`screen-reader-only` Class
+-----------------------
+
+If you use a table with icons instead of words (like [this one](https://www.docs.developers.amplitude.com/guides/amplitude-keys-guide/#keys-overview)), use a span tag with the `screen-reader-only` class to add alt text for accessibility. Put your alt text content between the `<span>` tags. 
+
+`|Key | Yes or No | 
+|------|---------------------------------------------------------------|
+| Key 1| :white_check_mark: <span class="screen-reader-only">Yes</span>|
+| Key 2| :x:<span class="screen-reader-only">No</span>.                | 
+
+Note that we must add this in for accessibility -- adding a tooltip to the icon is only visual and doesn't make it screenreader-friendly.
+
 Snippets
 --------
 
