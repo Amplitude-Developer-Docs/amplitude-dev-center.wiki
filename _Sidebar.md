@@ -5,7 +5,6 @@
   * [Write and Publish](#write-and-publish)
   * [Resources](#resources)
   * [Known issues and hacks](#known-issues-and-hacks-i-dont-feel-bad-about)
-
+* [Contribute](https://github.com/Amplitude-Developer-Docs/amplitude-dev-center/blob/main/CONTRIBUTING.md)
 * [Formatting Cheatsheet](./Formatting-Cheatsheet)
 * [Style Guide](./Style-Guide)
-
