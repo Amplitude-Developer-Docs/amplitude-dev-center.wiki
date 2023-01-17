@@ -282,10 +282,12 @@ See the formatting in action on [this page](https://www.docs.developers.amplitud
 
 If you use a table with icons instead of words (like [this one](https://www.docs.developers.amplitude.com/guides/amplitude-keys-guide/#keys-overview)), use a span tag with the `screen-reader-only` class to add alt text for accessibility. Put your alt text content between the `<span>` tags. 
 
-`|Key | Yes or No | 
+```
+|Key   | Yes or No                                                     |
 |------|---------------------------------------------------------------|
 | Key 1| :white_check_mark: <span class="screen-reader-only">Yes</span>|
-| Key 2| :x:<span class="screen-reader-only">No</span>.                | 
+| Key 2| :x:<span class="screen-reader-only">No</span>.                |
+```
 
 Note that we must add this in for accessibility -- adding a tooltip to the icon is only visual and doesn't make it screenreader-friendly.
 
