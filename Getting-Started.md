@@ -73,13 +73,11 @@ When you're ready, open a PR against main. Fill out the pull request template th
 
 ### 4. Merge
 
-After your PR is approved, we'll merge it. Merging to `main` publishes to the website.
+Merge. After your PR is approved, you can merge it if you have write access. If you don't, then someone on the team will merge for you.  Merging to `main` publishes to the website.
 
 ## Resources
 
-- [Formatting Cheatsheet](formatting-cheatsheet.md)
-- [Style Guide](style-guide.md)
-- [Contribution Guide](CONTRIBUTING.md)
+- [Contribution Guide](https://github.com/Amplitude-Developer-Docs/amplitude-dev-center/blob/main/CONTRIBUTING.md)
 - [Material Docs](https://squidfunk.github.io/mkdocs-material/)
 - [Markdown Link Check](https://github.com/tcort/markdown-link-check)
 - [Vale Docs](https://docs.errata.ai/)
