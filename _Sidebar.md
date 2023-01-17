@@ -28,3 +28,6 @@
   * [Tables](./Formatting-CheatsheetFormatting-Cheatsheet#snippets)
   * [Tooltips](./Formatting-CheatsheetFormatting-Cheatsheet#tooltips)
 * [Style Guide](./Style-Guide)
+  * [General Rules](./Style-Guide#general-rules)
+  * [Dummy Tokens](./Style-Guide#dummy-tokens)
+  * [Parameter Tables](./Style-Guide#parameter-tables)
