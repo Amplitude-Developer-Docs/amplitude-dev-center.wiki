@@ -41,6 +41,7 @@ A style guide helps us write for a global audience, and helps keep the docs acce
 |Don't use "since" when you mean "because"|Since there are millions of records in the queue, uploads can take a long time.|Because there are millions of records in the queue, uploads can take a long time.|
 |Don't use "once" when you mean "after" or "when".|Once the upload is finished, close the window.|When the upload is finished, close the window. / After the upload is finished, close the window.|
 |Don't refer to potential future functionality. As a public company, we want customers to make buying decisions based on current functionality. We can't say anything in the docs that can be construed as any promise.|Currently, only the wizzybop parameter is supported. In the future, Amplitude plans to add support for 8 other parameters.|The wizzybop parameter is supported.|
+|If the doc discusses personal information, privacy, or security issues. Contact the Legal department for review. | | 
 
 ## Dummy tokens
 -----------
