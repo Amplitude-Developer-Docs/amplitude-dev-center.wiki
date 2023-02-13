@@ -8,7 +8,7 @@ If you have any questions, comments, or concerns open an issue.
 
 ## Contribute
 
-Anyone can suggest changes to the docs. Just open a PR with your changes! See our [contribution guide](CONTRIBUTING.md) to get started.
+Anyone can suggest changes to the docs. Just open a PR with your changes! See our [contribution guide](https://github.com/Amplitude-Developer-Docs/amplitude-dev-center/blob/main/CONTRIBUTING.md) to get started.
 
 ## Install
 
