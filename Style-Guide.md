@@ -21,6 +21,18 @@ A style guide keeps our voice and how we talk about our products consistent. Con
 
 A style guide helps us write for a global audience, and helps keep the docs accessible. Writing for a global audience means that *all* readers can better understand our docs, and future translation will be cheaper, faster, and better. Global English is often more accessible. Simpler = better, almost always.
 
+## General writing tips
+--------------
+
+Keeping the 5 Cs in mind when writing for developer docs can quickly improve the quality of your writing: 
+
+- Clarity: Clarity makes sure your writing is easily understood by the maximum audience. Clarity lowers cognitive load and makes your docs (and by extension, product) seem easier to use. 
+- Concision: Being concise means you use the simplest terms and provide only the information your readers need. It means not adding every single detail about the product or feature into docs. If something has a lot of information that needs to be referenced, create a reference doc instead of cramming everything into the prose. 
+- Consistent: Consistency breeds trust in the company and the product. Consistency looks like using the same term/feature/label name throughout the doc. For example, don’t flip-flop between calling something `URI` and `endpoint URL`. Choose or follow a standard and stick to it. Consistency looks like following the established file naming conventions (for readable URLs), established formatting templates. Do not reinvent the wheel with each doc. Aim for consistency. 
+- Complete: Give all the information needed, but remain concise. For example: Don’t publish an SDK doc without all common initialization options documented. 
+- Correct: There is little worse than incorrect docs. Having NO documentation is better than having WRONG documentation. Make sure your docs are vetted for technical correctness by a peer or a SME.
+
+
 ## General rules
 -----------
 
