@@ -54,7 +54,7 @@ The changes Vale flags are mostly suggestions, but please make an effort to addr
 
 ### 4. (Optional, but highly encouraged) Install vscode-drawio
 
-vscode-drawio is a VS Code plugin that enables you to create and modify diagrams in VS Code without saving and pasting png files created by other diagramming applications like Lucidchart. 
+vscode-drawio is a VS Code plugin that enables you to create and edit diagrams in VS Code without saving and pasting png files created by other diagramming applications like Lucidchart so that you don't need to store a local png and an editable version and manage the two separately. Even better you can save your diagram, refresh the local server and see the updated image.
 
 - Install [vscode-drawio](https://marketplace.visualstudio.com/items?itemName=eightHundreds.vscode-drawio) to your VS Code.
 - Create a digram with suffix `.drawio.svg`. Or you can see existing [an existing example](https://github.com/Amplitude-Developer-Docs/amplitude-dev-center/blob/main/docs/assets/images/experiment/evaluation-implementation.drawio.svg)
