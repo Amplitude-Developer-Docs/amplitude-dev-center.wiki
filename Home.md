@@ -52,6 +52,13 @@ After it's installed, you can run Vale in the terminal. See [Vale docs](https://
 
 The changes Vale flags are mostly suggestions, but please make an effort to address problems. The closer we stick to the style guide, the better the docs are.
 
+### 4. (Optional, but highly encouraged) Install vscode-drawio
+
+vscode-drawio is a VS Code plugin that enables you to create and modify diagrams in VS Code without saving and pasting png files created by other diagramming applications like Lucidchart. 
+
+- Install [vscode-drawio](https://marketplace.visualstudio.com/items?itemName=eightHundreds.vscode-drawio) to your VS Code.
+- Create a digram with suffix `.drawio.svg`. Or you can see existing [an existing example](https://github.com/Amplitude-Developer-Docs/amplitude-dev-center/blob/main/docs/assets/images/experiment/evaluation-implementation.drawio.svg)
+
 ## Write and publish
 
 ### 1. Get the repo
