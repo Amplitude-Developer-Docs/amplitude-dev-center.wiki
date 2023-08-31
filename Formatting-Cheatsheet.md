@@ -319,6 +319,7 @@ They are different (i.e. better) than Snippets as they let you pass in variables
 Macros have be configured to use custom delimitters that don't conflict with the default markdown syntax. In our project, we use `@{%` and `%}` to `import` macros, and `@{{` and `}}` to `include` macros.
 
 `my-awesome-doc.md`
+
 ```
 @{% from 'my-awesome-macro-file.md' import my_awesome_macro %}
 @{{ my_awesome_macro("hi", 5) }}
@@ -326,6 +327,7 @@ Macros have be configured to use custom delimitters that don't conflict with the
 ```
 
 `my-awesome-macro-file.md`
+
 ```
 @{% macro my_awesome_macro(message, count=5) -%}
 !!!warning "Macros are awesome"
