@@ -325,6 +325,7 @@ Macros have be configured to use custom delimitters that don't conflict with the
 ```
 
 [Learn more](https://mkdocs-macros-plugin.readthedocs.io/en/latest/) (Macros docs)
+
 [Macro support PR](https://github.com/Amplitude-Developer-Docs/amplitude-dev-center/pull/703/files)
 
 Tables
