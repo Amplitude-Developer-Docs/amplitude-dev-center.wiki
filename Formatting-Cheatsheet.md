@@ -312,16 +312,25 @@ To use Snippets, add a file with the content in the `/includes` directory. In th
 Macros
 ------
 
-Macros are similar to Snippets, they let you embed arbitrary content (including markdown) in other documents. 
+Macros are similar to Snippets, they let you embed arbitrary content in other documents. 
 
-They are different (i.e. better) than Snippets as they let you pass in variables. For example, you can pass in a variable for a configuration option that changes depending on the product the doc is for.
+They are different (i.e. better) than Snippets as they let you pass in variables and support logic. For example, you can pass in a variable for a configuration option that changes depending on the product the doc is for.
 
 Macros have be configured to use custom delimitters that don't conflict with the default markdown syntax. In our project, we use `@{%` and `%}` to `import` macros, and `@{{` and `}}` to `include` macros.
 
+`my-awesome-doc.md`
 ```
 @{% from 'my-awesome-macro-file.md' import my_awesome_macro %}
 @{{ my_awesome_macro("hi", 5) }}
-@{{ my_awesome_macro("bye", 0) }}
+@{{ my_awesome_macro("bye") }}
+```
+
+`my-awesome-macro-file.md`
+```
+@{% macro my_awesome_macro(message, count=5) -%}
+!!!warning "Macros are awesome"
+    This macro is awesome. It was called with @{{message}}.@{% if count > 1 %}  Count=@{{count}}@{% endif %}.
+@{%- endmacro %}
 ```
 
 [Learn more](https://mkdocs-macros-plugin.readthedocs.io/en/latest/) (Macros docs)
