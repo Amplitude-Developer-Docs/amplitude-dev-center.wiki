@@ -309,6 +309,24 @@ To use Snippets, add a file with the content in the `/includes` directory. In th
 
 [Learn more](https://facelessuser.github.io/pymdown-extensions/extensions/snippets/ "https://facelessuser.github.io/pymdown-extensions/extensions/snippets/") (Snippets docs)
 
+Macros
+------
+
+Macros are similar to Snippets, they let you embed arbitrary content (including markdown) in other documents. 
+
+They are different (i.e. better) than Snippets as they let you pass in variables. For example, you can pass in a variable for a configuration option that changes depending on the product the doc is for.
+
+Macros have be configured to use custom delimitters that don't conflict with the default markdown syntax. In our project, we use `@{%` and `%}` to `import` macros, and `@{{` and `}}` to `include` macros.
+
+```
+@{% from 'my-awesome-macro-file.md' import my_awesome_macro %}
+@{{ my_awesome_macro("hi", 5) }}
+@{{ my_awesome_macro("bye", 0) }}
+```
+
+[Learn more](https://mkdocs-macros-plugin.readthedocs.io/en/latest/) (Macros docs)
+[Macro support PR](https://github.com/Amplitude-Developer-Docs/amplitude-dev-center/pull/703/files)
+
 Tables
 ------
 
