@@ -318,7 +318,7 @@ They are different (i.e. better) than Snippets as they let you pass in variables
 
 Macros have be configured to use custom delimitters that don't conflict with the default markdown syntax. In our project, we use `@{%` and `%}` to `import` macros, and `@{{` and `}}` to `include` macros.
 
-!!!warning "Macros not supported in `includes`"
+:warning: "Macros not supported in `includes`"
     At this macros are not supported in Snippets from `includes` files. If you can find a way to make this work, please submit a PR.
 
 `my-awesome-doc.md`
