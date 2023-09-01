@@ -329,9 +329,9 @@ Macros have be configured to use custom delimitters that don't conflict with the
 `my-awesome-macro-file.md`
 
 ```
-@{% macro my_awesome_macro(message, count=5) -%}
+@{% macro my_awesome_macro(message, count=0) -%}
 !!!warning "Macros are awesome"
-    This macro is awesome. It was called with @{{message}}.@{% if count > 1 %}  Count=@{{count}}@{% endif %}.
+    This macro was called with @{{message}}.@{% if count > 0 %} And count=@{{count}}.@{% endif %}
 @{%- endmacro %}
 ```
 
