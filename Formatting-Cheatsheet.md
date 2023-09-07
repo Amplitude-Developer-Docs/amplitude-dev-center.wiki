@@ -1,5 +1,7 @@
 This cheatsheet covers our most frequently-used formatting features like admonitions and code blocks.
 
+To see live examples of the rendered content, see the [Format Guide](https://www.docs.developers.amplitude.com/utils/formatguide/).
+
 Abbreviations
 -------------
 
